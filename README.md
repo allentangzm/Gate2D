@@ -1,0 +1,25 @@
+# Gate2D | From lattice geometry to navigation
+
+Can a two-segment construction from lattice geometry help a planner find clear paths? This offline study compares candidate generation, search effort and endpoint error. In 1,200 nonaxial blocked layouts the geometric candidates succeeded immediately in 292 cases versus 224 for random selection. That advantage did not consistently reduce collision checks or endpoint error. Simulation cannot establish hardware performance.
+
+## Try it locally
+
+Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -B reproduce.py
+```
+
+Each run writes a new directory under runs and compares outputs with baseline. The original two-box sampling seed is 20261221.
+
+## Source guide
+
+- Start with planner.py, scenarios.py and execution.py. See validation/v1 and validation/v2 for validation and ablations.
+- [Current study protocol](validation/v3/study/protocol.md) and [heading correction](validation/v3/study/correction.md). The superseded phase12 code is retained for audit only.
+- Research_V2 under validation contains earlier simulations, including MuJoCo source. The archived scripts and notebooks may require separate model assets, packages, historical data or report files. Only the root baseline is packaged for a self-contained replay after dependency installation.
+- Notebook outputs and embedded attachments are omitted. No physical trial photos, private manuscript, third-party model bundles or hardware credentials are distributed.
+
+Codex assisted with implementation, analysis, visualization, documentation and preparation of this source snapshot. The snapshot does not reconstruct individual authorship or a development timeline.

@@ -1,0 +1,6 @@
+{
+  "method": "G",
+  "radius_m": 0.55,
+  "rule": "smallest dev radius with solvability >=80% of all scenes and contact <1% of simulated trials on solved scenes. No qualifying radius: test not run.",
+  "caveat": "Swept disk proxy under assumed noise; no safety guarantee."
+}

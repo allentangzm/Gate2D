@@ -2,6 +2,10 @@
 
 Can a two-segment construction from lattice geometry help a planner find clear paths? This offline study compares candidate generation, search effort and endpoint error. In 1,200 nonaxial blocked layouts the geometric candidates succeeded immediately in 292 cases versus 224 for random selection. That advantage did not consistently reduce collision checks or endpoint error. Simulation cannot establish hardware performance.
 
+## Hardware calibration
+
+[Day 2 straight-line calibration](hardware/straight/) covers 15 D1 trials at three commanded distances. The report separates standing video estimates from resting tape readings and includes a script to reproduce the summary. These trials do not evaluate obstacle avoidance.
+
 ## Try it locally
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.

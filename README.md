@@ -6,6 +6,8 @@ Can a two-segment construction from lattice geometry help a planner find clear p
 
 [Day 2 straight-line calibration](hardware/straight/) covers 15 D1 trials at three commanded distances. The report separates standing video estimates from resting tape readings and includes a script to reproduce the summary. These trials do not evaluate obstacle avoidance.
 
+[Day 3 turn calibration](hardware/turns/) compares onboard heading with video estimates across 30 recorded D1 turns. In all ten 90° trials the late marker angle exceeded the onboard reading in magnitude. The report includes individual trials, measurement limitations and reproducible plots.
+
 ## Try it locally
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.

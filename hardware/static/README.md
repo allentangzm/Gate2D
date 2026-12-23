@@ -32,6 +32,8 @@ In recording 05 the J visits were only 0.062 cm apart, yet each was almost 3 cm 
 
 The locked X result exceeded the threshold by 0.0714 mm. Five frames from one hold gave errors of 2.956–3.034 cm and a maximum pairwise separation of 1.017 mm. This is descriptive variation, not a confidence interval. The numerical decision is reproducible, but the physical margin is unresolved.
 
+**Practical interpretation.** For a centimeter-scale description, X was approximately at the 3 cm limit. The observed frame variation spans the cutoff, so we give the 0.0714 mm excess no practical weight when describing camera performance. We retain the original decision and would not repeat the recording solely to obtain a value below the cutoff. Independent coverage of the extension remains a separate question.
+
 Independent AX and DX measurements placed X just 0.035 cm from its frozen reference. The BX and CX solution was sensitive to range rounding because X lies close to line BC. Equal weighting of all four ranges yielded an exploratory discrepancy of 2.787 cm on recording 05. It cannot replace the locked result. The earlier E-based tape coordinates also differed from the survey. Keep these references distinct.
 
 ## Implications and next experiment

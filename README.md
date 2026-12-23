@@ -2,13 +2,15 @@
 
 Can a two-segment construction from lattice geometry help a planner find clear paths? This offline study compares candidate generation, search effort and endpoint error. In 1,200 nonaxial blocked layouts the geometric candidates succeeded immediately in 292 cases versus 224 for random selection. That advantage did not consistently reduce collision checks or endpoint error. Simulation cannot establish hardware performance.
 
-## Hardware calibration
+## Hardware calibration and field observations
 
 [Day 2 straight-line calibration](hardware/straight/) covers 15 D1 trials at three commanded distances. The report separates standing video estimates from resting tape readings and includes a script to reproduce the summary. These trials do not evaluate obstacle avoidance.
 
 [Day 3 turn calibration](hardware/turns/) compares onboard heading with video estimates across 30 recorded D1 turns. In all ten 90° trials the late marker angle exceeded the onboard reading in magnitude. The report includes individual trials, measurement limitations and reproducible plots.
 
 [Day 4 static camera calibration](hardware/static/) reports five recordings and a placement repeatability study. All 16 main-field checks met the revised 3 cm limit on the final recording. The separate extension check missed it.
+
+[Day 5 empty-field routes](hardware/empty/) compares 15 selected D1 recordings. All estimated endpoints fell left of the target. The report includes the P46 repeat, measurement limitations and a reproducible sensitivity analysis.
 
 ## Try it locally
 

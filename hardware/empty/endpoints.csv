@@ -1,0 +1,16 @@
+trial,block,route,time_s,x_cm,y_cm,error_cm,later_error_cm,selection
+P46,1,early,59,238.0,102.63,62.66,63.79,supplementary
+P47,1,late,27,241.41,52.55,12.63,12.3,recorded
+P48,1,direct,43,235.88,54.43,15.0,15.73,recorded
+P49,2,early,45,252.28,44.25,12.99,12.58,recorded
+P50,2,direct,23,233.2,62.52,23.52,23.79,recorded
+P51,2,late,28,242.36,57.25,17.41,18.12,recorded
+P52,3,early,33,241.35,67.64,27.67,27.85,recorded
+P53,3,late,28,240.97,55.44,15.47,15.78,recorded
+P54,3,direct,25,239.21,52.01,12.03,12.49,recorded
+P55,4,early,33,242.47,54.61,14.81,15.65,recorded
+P56,4,direct,25,236.93,60.02,20.26,21.64,recorded
+P57,4,late,23,239.77,55.32,15.32,15.67,recorded
+P58,5,late,28,240.85,57.98,18.0,18.12,recorded
+P59,5,direct,25,243.48,48.42,9.11,9.45,recorded
+P60,5,early,33,238.68,86.72,46.74,47.97,recorded

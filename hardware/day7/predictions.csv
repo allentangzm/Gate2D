@@ -1,0 +1,9 @@
+route,window,combinations,mean_x_cm,mean_y_cm,rmse_cm,beyond_BC_max
+direct,early,125,268.057,42.858,28.385,125
+direct,late,125,270.023,27.971,32.451,125
+early,early,625,266.108,54.484,30.723,564
+early,late,625,266.702,51.519,31.049,567
+late,early,125,266.221,49.868,28.35,115
+late,late,125,266.903,49.214,28.801,115
+single_reference,early,25,264.032,42.215,24.981,10
+single_reference,late,25,265.968,27.551,29.457,20

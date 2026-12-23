@@ -14,6 +14,10 @@ Can a two-segment construction from lattice geometry help a planner find clear p
 
 [Day 6 single-box detours](hardware/layout_b/) reports three D1 runs with the same commands. Endpoint error ranged from 11.06 to 38.21 cm. The analysis includes the change in trial order, camera limitations and contact evidence.
 
+[Day 6 two-box trials](hardware/layout_c/) includes a cropped [D1 video](hardware/layout_c/P66.mp4) and a separate sensitivity analysis of 120 Go1 simulations.
+
+[Day 7 field review](hardware/day7/) reconciles 66 original slots and 12 supplementary entries. On 20 completed original routes, 19 video estimates fell left of the target. Formal independent scores remain unavailable. [Run the 1,200-scene demo](hardware/day7/demo/).
+
 ## Try it locally
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.

@@ -1,0 +1,15 @@
+stage,condition,planned,attempts,withheld,aborted,scored,missing_complete,contacts,known_contact_status,rmse,unit
+straight,0.4 m,5,5,0,0,0,5,,0,,cm
+straight,2.0 m,5,5,0,0,0,5,,0,,cm
+straight,1.2 m,5,5,0,0,0,5,,0,,cm
+turn,+45 deg,5,5,0,0,0,5,,0,,deg
+turn,+10 deg,5,5,0,1,0,4,,0,,deg
+turn,-45 deg,5,5,0,0,0,5,,0,,deg
+turn,+90 deg,5,5,0,0,0,5,,0,,deg
+turn,-90 deg,5,5,0,0,0,5,,0,,deg
+turn,-10 deg,5,5,0,0,0,5,,0,,deg
+empty,early,5,5,0,1,0,4,0,4,,cm
+empty,late,5,5,0,0,0,5,0,5,,cm
+empty,direct,5,5,0,0,0,5,0,5,,cm
+boxes,B,3,3,0,0,0,3,0,3,,cm
+boxes,C,3,3,0,0,0,3,0,3,,cm

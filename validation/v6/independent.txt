@@ -1,0 +1,1 @@
+50000 problems, 37286 solved, 20675 admitting a tangent path, 0 mismatched rows

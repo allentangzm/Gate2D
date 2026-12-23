@@ -1,0 +1,5 @@
+square 2015 1800
+fine 2015 1800
+oblique 2015 1800
+critical 2015 1800
+negative 2015 1800

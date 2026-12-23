@@ -1,0 +1,35 @@
+Nominal V4 layout B | 7986 clear acute bends of 57599
+HaltonFirst bend (128,102) cm, 67.5181 deg, 291.686 cm, 0 layer visits
+LayerFirst bend (109,82) cm, 54.7303 deg, 273.968 cm, 1 layer visits
+LayerAngle bend (130,-41) cm, 53.8711 deg, 272.917 cm, 7 layer visits
+LayerLength bend (110,81) cm, 53.8711 deg, 272.917 cm, 7 layer visits
+Nominal V4 layout C | 0 clear acute bends of 57599
+PASS | 360/360 feasibility decisions and optima match, 274 feasible.
+-1 HaltonFirst 1.02162 s checksum 4.49014e+08
+-1 LayerAngle 0.209084 s checksum 5.20391e+08
+-1 LayerFirst 0.118967 s checksum 5.74426e+08
+0 LayerFirst 0.120199 s checksum 5.74426e+08
+0 LayerAngle 0.20896 s checksum 5.20391e+08
+0 HaltonFirst 1.00719 s checksum 4.49014e+08
+1 LayerFirst 0.120399 s checksum 5.74426e+08
+1 LayerAngle 0.207342 s checksum 5.20391e+08
+1 HaltonFirst 1.04091 s checksum 4.49014e+08
+2 LayerFirst 0.118419 s checksum 5.74426e+08
+2 LayerAngle 0.209009 s checksum 5.20391e+08
+2 HaltonFirst 0.985489 s checksum 4.49014e+08
+3 LayerFirst 0.117884 s checksum 5.74426e+08
+3 HaltonFirst 1.01561 s checksum 4.49014e+08
+3 LayerAngle 0.208824 s checksum 5.20391e+08
+4 LayerAngle 0.208303 s checksum 5.20391e+08
+4 LayerFirst 0.11717 s checksum 5.74426e+08
+4 HaltonFirst 1.00939 s checksum 4.49014e+08
+5 LayerAngle 0.20934 s checksum 5.20391e+08
+5 LayerFirst 0.118272 s checksum 5.74426e+08
+5 HaltonFirst 1.01674 s checksum 4.49014e+08
+6 LayerFirst 0.12015 s checksum 5.74426e+08
+6 HaltonFirst 1.01929 s checksum 4.49014e+08
+6 LayerAngle 0.209085 s checksum 5.20391e+08
+Median of seven rounds | 1008000 repeated searches each
+HaltonFirst 1.01561 s
+LayerFirst 0.118419 s
+LayerAngle 0.20896 s

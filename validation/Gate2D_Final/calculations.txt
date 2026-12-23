@@ -1,0 +1,13 @@
+Layout B and C 7986 0 minimum angle ties [(110, 81), (130, -41)]
+(128, 102) turn (deg) 67.51812594222176 length (cm) 291.6860245469602 extra radius (cm) 4.143253577908595 positive side True
+(110, 81) turn (deg) 53.87105289947987 length (cm) 272.9174125544338 extra radius (cm) 0.04912041859275007 positive side True
+(130, -41) turn (deg) 53.87105289947987 length (cm) 272.9174125544338 extra radius (cm) 0.04912041859275007 positive side False
+Video observations 20 left 19 RMSE 20.516449497902894
+Median P66 group [('P62', 14.484930099934894), ('P64', 5.913214016082965), ('P66', 14.304684547378178)]
+P65 recheck missing
+new baseline 0.8726083333333333 V6 0.07843980034722223 ratio 11.124560866685515 saved % 91.010881130646
+graph baseline 68.62433858506944 V6 67.2380771701389 ratio 1.0206172078868756 saved % 2.0200725333215153
+Radius (cm) 55 feasible bends 7986 best turn (degrees) 53.87105289947987 matching side (110, 81) length (m) 2.729174125544338 extra to original disk (cm) 0.04912041859275007
+Radius (cm) 56 feasible bends 7504 best turn (degrees) 55.3388391810294 matching side (110, 83) length (m) 2.747275683941881 extra to original disk (cm) 1.3132605756140876
+Radius (cm) 58 feasible bends 6542 best turn (degrees) 57.505072165635966 matching side (110, 86) length (m) 2.775265908131621 extra to original disk (cm) 3.1544926412561907
+Radius (cm) 60 feasible bends 5638 best turn (degrees) 59.7402100738543 matching side (109, 89) length (m) 2.8058379917635397 extra to original disk (cm) 5.403819013193598

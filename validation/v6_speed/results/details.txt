@@ -1,0 +1,79 @@
+new coverage, mean, median, p95, stretch, turn, tests, early, legal, batch
+H20only 441.0 0.06486 0.04622 0.17056 1.12034 51.86596 62.20972 - - 0.126353
+OpenMix 559.0 0.07124 0.03516 0.19669 1.08261 41.34917 47.93889 - - 0.121257
+H1V6 559.0 0.07622 0.0612 0.2006 1.07727 38.62937 51.22222 - - 0.125353
+V6 559.0 0.07844 0.05991 0.19538 1.06283 34.37128 49.8375 - - 0.128541
+H4V6 559.0 0.07948 0.04166 0.22794 1.0922 45.36742 58.52917 - - 0.132128
+H20V6 559.0 0.10847 0.04556 0.35294 1.12408 53.0121 92.09444 - - 0.175082
+V6Angle 559.0 0.13961 0.13152 0.27606 1.04908 28.35973 82.91389 - - 0.201377
+V6Length 559.0 0.14051 0.13022 0.27495 1.04902 28.40356 80.28194 - - 0.196466
+CapRestartAngle 559.0 0.17927 0.16278 0.40254 1.04908 28.35973 108.425 - - 
+TangentTree 559.0 0.82804 0.04428 3.73704 1.07528 37.50969 842.04167 - - 2.092299
+H20Tree 559.0 0.87261 0.04558 3.99206 1.1358 55.35272 908.64722 - - 2.29364
+ColumnTree 559.0 0.89938 0.04167 3.97968 1.12851 51.7553 936.95556 - - 2.358187
+HaltonTree 559.0 0.91219 0.07422 4.06953 1.1358 55.35272 908.64722 - - 2.419967
+UniformTree 559.0 0.91465 0.0625 3.9619 1.14428 59.54731 948.78333 - - 2.428658
+DyadicTree 559.0 0.94368 0.04753 4.05287 1.18868 65.9896 977.79583 - - 2.38123
+H4Tree 559.0 0.97662 0.31056 3.89363 1.13535 58.65215 1003.15139 - - 2.537351
+H1Tree 559.0 1.05456 0.36392 4.00475 1.14195 64.33474 1072.59861 - - 2.753678
+Tree 559.0 1.11668 0.4043 4.0037 1.14144 69.75968 1128.44306 - - 2.931957
+ClosureAngle 559.0 4.25011 3.625 7.22925 1.04908 28.35973 82.91389 - - 
+HaltonTreeLength 559.0 14.88003 8.813 45.6018 1.04902 28.40356 10806.65 - - 
+LayerScanAngle 559.0 61.43872 49.75 144.49135 1.04908 28.35973 31056.4625 - - 
+HaltonTreeAngle 559.0 359.32432 76.7295 1335.9021 1.04908 28.35973 161549.41528 - - 
+graph coverage, mean, median, p95, stretch, turn, tests, early, legal, batch
+V6-Lazy 702.0 67.23808 0.07292 331.6521 1.07626 - - 557.0 688.0 106.086749
+V6Angle-Lazy 702.0 67.25462 0.18619 338.13125 1.06471 - - 557.0 688.0 106.416203
+V6Length-Lazy 702.0 67.64265 0.18489 340.39825 1.0645 - - 557.0 688.0 106.321065
+H4V6-Lazy 702.0 67.66063 0.05991 334.07465 1.09951 - - 557.0 688.0 106.140857
+OpenMix-Lazy 702.0 67.67479 0.05469 330.47885 1.09216 - - 557.0 688.0 106.296297
+H20Tree-Lazy 702.0 68.62434 0.0573 340.1875 1.13264 - - 557.0 688.0 108.315914
+H20-Lazy 702.0 95.60189 0.05728 393.12915 1.11376 - - 439.0 688.0 144.971817
+Weighted 702.0 106.08617 21.1665 404.5524 1.14133 - - 0.0 523.0 119.668056
+Lazy 702.0 147.01795 89.0 394.9393 1.05147 - - 0.0 687.0 210.740625
+Theta 702.0 195.54294 103.0835 675.5173 1.0513 - - 0.0 691.0 232.244907
+Astar 702.0 271.83336 188.9165 901.4292 1.11168 - - 0.0 550.0 297.305265
+Dijkstra 702.0 859.94946 845.6455 1114.22325 1.11168 - - 0.0 554.0 918.445429
+Saved pct and CI
+V6 HaltonTree 11.629 91.401 90.182 92.376 423 4
+V6 H20Tree 11.125 91.011 89.678 92.066 369 1
+V6 H1V6 0.972 -2.912 -5.051 -1.156 599 2
+V6 H4V6 1.013 1.309 -1.25 3.46 465 0
+OpenMix V6 1.101 9.173 7.512 10.824 244 229
+OpenMix HaltonTree 12.804 92.19 91.076 93.098 574 3
+OpenMix H20Tree 12.248 91.835 90.62 92.819 363 74
+OpenMix H1V6 1.07 6.529 4.657 8.303 536 46
+OpenMix H4V6 1.116 10.362 8.655 11.712 434 120
+V6-Lazy Lazy 2.187 54.265 48.812 59.764 630 0
+V6-Lazy H20-Lazy 1.422 29.669 23.671 36.117 248 5
+V6-Lazy H20Tree-Lazy 1.021 2.02 1.12 2.854 306 3
+V6-Lazy Weighted 1.578 36.619 30.194 42.704 610 0
+V6Length-Lazy Lazy 2.173 53.99 48.553 59.478 632 0
+V6Length-Lazy H20-Lazy 1.413 29.245 23.245 35.674 193 3
+V6Length-Lazy H20Tree-Lazy 1.015 1.431 0.613 2.306 243 2
+V6Length-Lazy Weighted 1.568 36.238 29.782 42.319 609 1
+new 1280 V6 [('all', np.int64(559), np.float64(0.0784), np.float64(0.0599)), ('tight', np.int64(225), np.float64(0.0288), np.float64(0.0261)), ('open', np.int64(240), np.float64(0.0635), np.float64(0.0612)), ('clutter', np.int64(94), np.float64(0.143), np.float64(0.1354)), ('feasible', np.int64(559), np.float64(0.0646), np.float64(0.056)), ('failed', np.int64(0), np.float64(0.1264), np.float64(0.1237))]
+new 1280 OpenMix [('all', np.int64(559), np.float64(0.0712), np.float64(0.0352)), ('tight', np.int64(225), np.float64(0.029), np.float64(0.0261)), ('open', np.int64(240), np.float64(0.0415), np.float64(0.0234)), ('clutter', np.int64(94), np.float64(0.1433), np.float64(0.1361)), ('feasible', np.int64(559), np.float64(0.0553), np.float64(0.0312)), ('failed', np.int64(0), np.float64(0.1267), np.float64(0.125))]
+new 1280 H20Tree [('all', np.int64(559), np.float64(0.8726), np.float64(0.0456)), ('tight', np.int64(225), np.float64(0.1543), np.float64(0.0287)), ('open', np.int64(240), np.float64(0.0537), np.float64(0.0234)), ('clutter', np.int64(94), np.float64(2.4098), np.float64(1.6465)), ('feasible', np.int64(559), np.float64(0.4552), np.float64(0.03)), ('failed', np.int64(0), np.float64(2.3218), np.float64(1.6002))]
+new 1280 HaltonTree [('all', np.int64(559), np.float64(0.9122), np.float64(0.0742)), ('tight', np.int64(225), np.float64(0.1793), np.float64(0.0443)), ('open', np.int64(240), np.float64(0.0713), np.float64(0.0312)), ('clutter', np.int64(94), np.float64(2.486), np.float64(1.7155)), ('feasible', np.int64(559), np.float64(0.4834), np.float64(0.0456)), ('failed', np.int64(0), np.float64(2.4011), np.float64(1.6862))]
+new 1280 H1V6 [('all', np.int64(559), np.float64(0.0762), np.float64(0.0612)), ('tight', np.int64(225), np.float64(0.0274), np.float64(0.0286)), ('open', np.int64(240), np.float64(0.053), np.float64(0.0625)), ('clutter', np.int64(94), np.float64(0.1482), np.float64(0.1413)), ('feasible', np.int64(559), np.float64(0.0597), np.float64(0.0378)), ('failed', np.int64(0), np.float64(0.1335), np.float64(0.1315))]
+scenes 1280 V6 [('all', np.int64(274), np.float64(0.0784), np.float64(0.0612))]
+scenes 1280 OpenMix [('all', np.int64(274), np.float64(0.0711), np.float64(0.0352))]
+scenes 1280 H20Tree [('all', np.int64(274), np.float64(0.7031), np.float64(0.0469))]
+scenes 1280 HaltonTree [('all', np.int64(274), np.float64(0.7409), np.float64(0.0703))]
+scenes 1280 H1V6 [('all', np.int64(274), np.float64(0.0771), np.float64(0.0631))]
+historical 1024 V6 [('all', np.int64(462), np.float64(0.0465), np.float64(0.0462))]
+historical 1024 OpenMix [('all', np.int64(462), np.float64(0.0365), np.float64(0.026))]
+historical 1024 H20Tree [('all', np.int64(462), np.float64(0.15), np.float64(0.0234))]
+historical 1024 HaltonTree [('all', np.int64(462), np.float64(0.1708), np.float64(0.0338))]
+historical 1024 H1V6 [('all', np.int64(462), np.float64(0.0414), np.float64(0.0299))]
+new 160 V6 [('all', np.int64(557), np.float64(0.078), np.float64(0.0599))]
+new 160 OpenMix [('all', np.int64(557), np.float64(0.0708), np.float64(0.0352))]
+new 160 H20Tree [('all', np.int64(557), np.float64(0.6771), np.float64(0.0469))]
+new 160 HaltonTree [('all', np.int64(557), np.float64(0.7163), np.float64(0.0729))]
+new 160 H1V6 [('all', np.int64(557), np.float64(0.0759), np.float64(0.0612))]
+new 320 V6 [('all', np.int64(557), np.float64(0.0782), np.float64(0.0605))]
+new 320 OpenMix [('all', np.int64(557), np.float64(0.0709), np.float64(0.0352))]
+new 320 H20Tree [('all', np.int64(557), np.float64(0.7603), np.float64(0.0475))]
+new 320 HaltonTree [('all', np.int64(557), np.float64(0.8), np.float64(0.0742))]
+new 320 H1V6 [('all', np.int64(557), np.float64(0.0759), np.float64(0.0605))]

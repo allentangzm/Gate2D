@@ -1,0 +1,3 @@
+One-bend checks: 66000 rows, 52543 feasible outputs checked. All complete methods agree with enumeration. Halton-only misses: Counter({('new', 1280): 118, ('new', 160): 118, ('new', 320): 116, ('historical', 1024): 56, ('scenes', 1280): 47})
+Batch checksums and solved counts match all 187 timing rows.
+Graph and hybrid checks: 8640 rows, 8424 valid paths. A* and Dijkstra matched in length on every scene.

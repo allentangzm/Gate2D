@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gate2D · Explore one-bend search</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4%;font:16px/1.45 system-ui;color:#18324a;background:#fafbf9}h1{font:36px Georgia;margin:.35em 0}main{display:grid;grid-template-columns:55% 1fr;gap:3%}canvas{width:100%}section{background:white;padding:15px;margin:.5em 0;border-left:5px solid}small{color:#426373}input,button{font:inherit;padding:.25em}button{border:1px solid #147069;border-radius:5px;background:white;color:#147069;cursor:pointer}input[type=range]{width:100%;accent-color:#087b74}a{color:#08655e}output{font-weight:bold}@media(max-width:720px){main{display:block}}
+</style>
+<a href="REPORT.html">Gate2D V6 report</a><h1>How much turn does the route need?</h1>
+<p>Inspect computed results for 360 fields, each with 1,280 forward intervals. Move the angle limit to see which recorded bends fit. The green lens sits inside the blue acute disk. Orange disks show required clearance.</p>
+<label>Scene <input id="scene" type="number" min="0" max="359" value="25"></label>
+<button data-i="25">Compare bends</button> <button data-i="230">Turn vs length</button> <button id="over">Needs over 45°</button> <button id="none">No acute bend</button>
+<main><div><canvas id="plot" width="850" height="850"></canvas><small>Start on left · goal on right · dashed direct path blocked. Colors identify routes. Coincident lines may overlap.</small></div><div><h3 id="info"></h3><label>Maximum bend <output id="limit"></output><input type="range" min="0" max="90" step=".5" value="45" id="cap"></label>
+<p id="msg" aria-live="polite"></p><div id="cards"></div></div></main>
+<p>One-bend geometric model only. The slider filters stored solutions. The minimum-turn optimum decides feasibility. The shortest entry minimizes length over all acute bends, regardless of slider position. Angles at 90° are excluded. No vehicle motion is modeled.</p>
+<script>
+const data=##DATA##;
+const el=id=>document.getElementById(id), index=el('scene'), canvas=el('plot'),ctx=canvas.getContext('2d'),keys=['HaltonFirst','LayerFirst','LayerAngle','LayerLength'],names=['Halton + tree','Layer · first feasible','Layer · minimum turn','Layer · shortest'],colors=['#ad4c28','#247aa2','#007564','#604384'];
+function draw(){
+const i=Number(index.value);if(!Number.isInteger(i)||i<0||i>=data.length)return;
+const r=data[i],g=r.g,t=Number(el('cap').value),c=Math.cos(t*Math.PI/180),s=Math.sin(t*Math.PI/180);
+el('info').textContent='Field '+i+'  ·  '+r.w+' m  ·  '+r.centers.length+' disks';
+el('limit').textContent=t+'°';
+const im=ctx.createImageData(850,850);
+for(let j=0;j<850;j++)for(let k=0;k<850;k++){
+const x=(k-25)/800,y=(425-j)/800,d=x*(1-x)+y*(g-y),off=4*(850*j+k);
+if(x<0||x>1||Math.abs(y)>.5)continue;
+const ok=d>0,fit=ok&&d*s>=Math.abs(x*g-y)*c;
+im.data[off]=fit?176:ok?222:245;im.data[off+1]=fit?226:ok?233:246;im.data[off+2]=fit?218:ok?241:247;im.data[off+3]=255;
+}
+ctx.putImageData(im,0,0);ctx.save();ctx.translate(25,425);ctx.scale(800,-800);ctx.beginPath();ctx.rect(0,-.5,1,1);ctx.clip();
+for(const [x,y] of r.centers){ctx.beginPath();ctx.arc(x,y,.55/r.w,0,Math.PI*2);ctx.fillStyle='#d3984e55';ctx.fill();ctx.lineWidth=.002;ctx.strokeStyle='#bc7833';ctx.stroke()}
+ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(1,g);ctx.strokeStyle='#444';ctx.lineWidth=.003;ctx.setLineDash([.01,.01]);ctx.stroke();ctx.setLineDash([]);
+let str='';const best=r.routes.LayerAngle[3];
+el('msg').textContent=best<0?'No feasible acute bend on this lattice.':best>t+1e-9?'The limit excludes all feasible bends. Minimum '+best.toFixed(3)+'°.':'A feasible bend exists under this limit.';
+keys.forEach((key,k)=>{const [x,y,l,a,n]=r.routes[key];if(x<0)return;
+ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(x/1280,y/1280);ctx.lineTo(1,g);ctx.strokeStyle=colors[k];ctx.lineWidth=.005;ctx.globalAlpha=a<=t+1e-9?1:.35;ctx.stroke();ctx.beginPath();ctx.arc(x/1280,y/1280,.009,0,7);ctx.fillStyle=colors[k];ctx.fill();
+str+='<section style="border-color:'+colors[k]+'"><b>'+names[k]+'</b><br>'+a.toFixed(3)+'° · '+l.toFixed(4)+' m · '+(a<=t+1e-9?'fits':'over limit')+'<br><small>Bend ('+x+', '+y+')'+(n?' · '+n+' layer visits':'')+'</small></section>'});
+ctx.restore();el('cards').innerHTML=str;
+}
+function show(i){index.value=i;draw()}
+index.oninput=draw;el('cap').oninput=draw;document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>show(b.dataset.i));
+el('none').onclick=()=>show(data.findIndex(d=>d.routes.LayerAngle[3]<0));el('over').onclick=()=>show(data.findIndex(d=>d.routes.LayerAngle[3]>45));draw();
+</script></html>

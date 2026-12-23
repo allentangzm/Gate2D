@@ -1,0 +1,28 @@
+1280 V5Column 1.9552
+1280 V5Literal 2.3865
+1280 V5Tree 2.3153
+1280 V5Halton 1.7747
+1280 V5Uniform 1.9406
+1280 OneDisk 1.6153
+1280 V5Dyadic 1.7083
+1280 LayerFirst 0.292
+1280 LayerAngle 0.5361
+1280 LayerLength 0.5303
+1024 V5Column 0.3834
+1024 V5Literal 0.9246
+1024 V5Tree 0.923
+1024 V5Halton 0.3754
+1024 V5Uniform 0.4229
+1024 OneDisk 0.2293
+1024 V5Dyadic 0.3248
+1024 LayerFirst 0.1148
+1024 LayerAngle 0.3483
+1024 LayerLength 0.3769
+Changed outputs 0
+HaltonFirst [0.3677, 2.0133] mean,median layers 0 0.0
+LayerFirst [0.0669, 0.1304] mean,median layers 1 1.0
+LayerAngle [0.1826, 0.1274] mean,median layers 17.01094890510949 7.0
+LayerLength [0.1938, 0.131] mean,median layers 16.66788321167883 6.0
+tradeoff 230 [('HaltonFirst', '65.684964689', '15.167174803'), ('LayerFirst', '40.277582773', '13.06191668'), ('LayerAngle', '30.265912969', '13.082962715'), ('LayerLength', '40.395984855', '13.061507413')]
+sample 25 {'id': '25', 'w': '2.4', 'g': '-0.25', 'grid': 'square', 'n': '1280', 'method': 'LayerAngle', 'x': '705', 'y': '82', 'length': '2.6462683316', 'turn': '41.592948082', 'layers': '6', 'points': '4', 'tests': '18', 'forced': '2', 'tiles': '0', 'restart': '0', 'us': '0.0584', 't0': '0.1166', 't1': '0.075', 't2': '0.0584', 't3': '0.0584', 't4': '0.0584'}
+Changed outputs 0

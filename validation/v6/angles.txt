@@ -1,0 +1,16 @@
+80 square angle 45.0 solved 272 over 59 different 64 max loss 7.0727
+80 fine angle 26.57 solved 273 over 114 different 71 max loss 12.3886
+80 oblique angle 63.43 solved 273 over 22 different 63 max loss 9.5686
+80 critical angle 90.0 solved 272 over 0 different 54 max loss 11.4
+80 negative angle 102.68 solved 271 over 0 different 56 max loss 8.4855
+320 square angle 45.0 solved 274 over 60 different 59 max loss 11.2125
+320 fine angle 26.57 solved 274 over 115 different 55 max loss 9.72
+320 oblique angle 63.43 solved 274 over 21 different 45 max loss 11.0239
+320 critical angle 90.0 solved 274 over 0 different 60 max loss 9.9972
+320 negative angle 102.68 solved 274 over 0 different 64 max loss 10.215
+1280 square angle 45.0 solved 274 over 59 different 55 max loss 10.1301
+1280 fine angle 26.57 solved 274 over 115 different 51 max loss 10.1301
+1280 oblique angle 63.43 solved 274 over 21 different 48 max loss 9.873
+1280 critical angle 90.0 solved 274 over 0 different 61 max loss 9.9546
+1280 negative angle 102.68 solved 274 over 0 different 57 max loss 9.807
+1024 square angle 45.0 solved 462 over 80 different 92 max loss 12.1385

@@ -1,0 +1,3 @@
+results 25200 21218 successful paths checked 1680 oracle pairs
+extra 3840 3616 successful paths checked 480 oracle pairs
+Graph replay identical except time 2400 checked routes 2390

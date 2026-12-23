@@ -1,6 +1,38 @@
-# Gate2D | From lattice geometry to navigation
+# Gate2D | The 90° Gate
 
-Can a two-segment construction from lattice geometry help a planner find clear paths? This offline study compares candidate generation, search effort and endpoint error. In 1,200 nonaxial blocked layouts the geometric candidates succeeded immediately in 292 cases versus 224 for random selection. That advantage did not consistently reduce collision checks or endpoint error. Simulation cannot establish hardware performance.
+When the straight line is blocked, can a planner pick a clear bend with the smallest possible turn? Gate2D uses lattice geometry to skip impossible bends, then tests how much computation this saves and where the method stops working.
+
+**[Read the research report (PDF)](validation/Gate2D_Final/Gate2D_Research.pdf)** · [Run the offline demo](validation/Gate2D_Final/) · [Verify the benchmark](validation/v6_speed/) · [Watch a D1 trial](hardware/layout_c/P66.mp4)
+
+## Main findings
+
+| Experiment | Result | Scope |
+|---|---|---|
+| One bend, 720 new fields | V6 averaged 0.078 µs versus 0.873 µs for cached Halton + tree. Both solved the same 559 cases. | 1,280 intervals, common C++ implementation. Cached Halton had a lower median. |
+| General planning on those fields | V6 + Lazy Theta* averaged 67.2 µs versus 68.6 µs with the Halton + tree shortcut. Both solved 702 cases. | 160 intervals. The fallback allowed more turns and dominated the running time. |
+| Nominal one-box layout | The smallest turn was 53.87°. Its centerline passed 0.49 mm beyond the 55 cm exclusion radius. | Modeled margin. Actual body clearance requires separate measurement. |
+| D1 field observations | Video placed the marker left of the target on 19 of 20 completed original routes. Endpoint RMSE was 20.52 cm. | Fixed command sequences. The physical D1 has not tested V6. |
+
+Timings include failures and depend on hardware and scene mix. The study uses local implementations. V6's one-bend rejection leaves longer routes possible. See the [method and proofs](validation/v6/REPORT.md), [measurement limitations](validation/v4/Gate2D_V4.md) and [paired comparisons](validation/v6_speed/results/paired.csv).
+
+## Quick start
+
+Download the repository and open [Explorer.html](validation/Gate2D_Final/demo/Explorer.html) locally to review 360 scenes. For an actual search and correctness check, run the following from the repository root with a C++17 compiler.
+
+```sh
+cd validation/Gate2D_Final/demo
+clang++ -O3 -std=c++17 review.cpp -o review
+./review
+```
+
+The demo checks all 360 answers, then repeats the scenes to make the timing measurable. The [separate 720-field study](validation/v6_speed/) includes the raw timings, source, seeds and independent exhaustive reference. All checks run offline.
+
+## How the research developed
+
+- [V4 · From acute decomposition to walking](validation/v4/Gate2D_V4.pdf) compares two mathematical candidates with broader search and separates Go1 simulations from D1 observations.
+- [V5 · Spatial search](validation/v5/REPORT.md) tests sample order, angle caps and general graph search.
+- [V6 · One-bend optimization](validation/v6/brief/Gate2D_Reviewer_Brief.pdf) uses tangent constraints and forward layers to minimize turn or length. [Numerical correction](validation/v6/correction.md).
+- [V6 follow-up · Computing speed](validation/v6_speed/output/pdf/V6_Search_Benchmark.pdf) compares 22 one-bend configurations and 12 general planning configurations. Open the [interactive tables](validation/v6_speed/output/pdf/V6_Search_Benchmark.html) locally.
 
 ## Hardware calibration and field observations
 
@@ -18,7 +50,7 @@ Can a two-segment construction from lattice geometry help a planner find clear p
 
 [Day 7 field review](hardware/day7/) reconciles 66 original slots and 12 supplementary entries. On 20 completed original routes, 19 video estimates fell left of the target. Formal independent scores remain unavailable. [Run the 1,200-scene demo](hardware/day7/demo/).
 
-## Try it locally
+## Original 2D baseline
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.
 
@@ -34,8 +66,8 @@ Each run writes a new directory under runs and compares outputs with baseline. T
 ## Source guide
 
 - Start with planner.py, scenarios.py and execution.py. See validation/v1 and validation/v2 for validation and ablations.
-- [Current study protocol](validation/v3/study/protocol.md) and [heading correction](validation/v3/study/correction.md). The superseded phase12 code is retained for audit only.
-- Research_V2 under validation contains earlier simulations, including MuJoCo source. The archived scripts and notebooks may require separate model assets, packages, historical data or report files. Only the root baseline is packaged for a self-contained replay after dependency installation.
-- Notebook outputs and embedded attachments are omitted. No physical trial photos, private manuscript, third-party model bundles or hardware credentials are distributed.
+- [Earlier V3 protocol](validation/v3/study/protocol.md) and [heading correction](validation/v3/study/correction.md). The superseded phase12 code is retained for audit only.
+- Research_V2 under validation contains earlier simulations, including MuJoCo source. The archived scripts and notebooks may require separate model assets, packages, historical data or report files. The newer studies include their own reproduction instructions.
+- Notebook outputs and embedded attachments are omitted. The archive includes selected field images and the cropped P66 clip. Raw camera recordings, the private mathematical manuscript, third-party model bundles and hardware credentials are excluded.
 
 Codex assisted with implementation, analysis, visualization, documentation and preparation of this source snapshot. The snapshot does not reconstruct individual authorship or a development timeline.

@@ -1,0 +1,67 @@
+id,stage,block,condition,status,contact
+P01,straight,1,0.4 m,COMPLETED,
+P02,straight,1,2.0 m,COMPLETED,
+P03,straight,1,1.2 m,COMPLETED,
+P04,straight,2,1.2 m,COMPLETED,
+P05,straight,2,0.4 m,COMPLETED,
+P06,straight,2,2.0 m,COMPLETED,
+P07,straight,3,0.4 m,COMPLETED,
+P08,straight,3,1.2 m,COMPLETED,
+P09,straight,3,2.0 m,COMPLETED,
+P10,straight,4,0.4 m,COMPLETED,
+P11,straight,4,1.2 m,COMPLETED,
+P12,straight,4,2.0 m,COMPLETED,
+P13,straight,5,2.0 m,COMPLETED,
+P14,straight,5,0.4 m,COMPLETED,
+P15,straight,5,1.2 m,COMPLETED,
+P16,turn,1,+45 deg,COMPLETED,
+P17,turn,1,+10 deg,COMPLETED,
+P18,turn,1,-45 deg,COMPLETED,
+P19,turn,1,+90 deg,COMPLETED,
+P20,turn,1,-90 deg,COMPLETED,
+P21,turn,1,-10 deg,COMPLETED,
+P22,turn,2,+90 deg,COMPLETED,
+P23,turn,2,-10 deg,COMPLETED,
+P24,turn,2,-45 deg,COMPLETED,
+P25,turn,2,+45 deg,COMPLETED,
+P26,turn,2,-90 deg,COMPLETED,
+P27,turn,2,+10 deg,COMPLETED,
+P28,turn,3,-45 deg,COMPLETED,
+P29,turn,3,+45 deg,COMPLETED,
+P30,turn,3,+10 deg,ABORTED,
+P31,turn,3,-90 deg,COMPLETED,
+P32,turn,3,+90 deg,COMPLETED,
+P33,turn,3,-10 deg,COMPLETED,
+P34,turn,4,+45 deg,COMPLETED,
+P35,turn,4,-45 deg,COMPLETED,
+P36,turn,4,+10 deg,COMPLETED,
+P37,turn,4,-90 deg,COMPLETED,
+P38,turn,4,-10 deg,COMPLETED,
+P39,turn,4,+90 deg,COMPLETED,
+P40,turn,5,+90 deg,COMPLETED,
+P41,turn,5,+45 deg,COMPLETED,
+P42,turn,5,-90 deg,COMPLETED,
+P43,turn,5,-10 deg,COMPLETED,
+P44,turn,5,-45 deg,COMPLETED,
+P45,turn,5,+10 deg,COMPLETED,
+P46,empty,1,early,ABORTED,
+P47,empty,1,late,COMPLETED,0
+P48,empty,1,direct,COMPLETED,0
+P49,empty,2,early,COMPLETED,0
+P50,empty,2,direct,COMPLETED,0
+P51,empty,2,late,COMPLETED,0
+P52,empty,3,early,COMPLETED,0
+P53,empty,3,late,COMPLETED,0
+P54,empty,3,direct,COMPLETED,0
+P55,empty,4,early,COMPLETED,0
+P56,empty,4,direct,COMPLETED,0
+P57,empty,4,late,COMPLETED,0
+P58,empty,5,late,COMPLETED,0
+P59,empty,5,direct,COMPLETED,0
+P60,empty,5,early,COMPLETED,0
+P61,boxes,1,B,COMPLETED,0
+P62,boxes,1,C,COMPLETED,0
+P63,boxes,2,B,COMPLETED,0
+P64,boxes,2,C,COMPLETED,0
+P65,boxes,3,B,COMPLETED,0
+P66,boxes,3,C,COMPLETED,0

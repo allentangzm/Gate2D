@@ -1,0 +1,1 @@
+Separate follow-up after seeing the per-scene timing. Some end-to-end differences were small and the two complete shortcuts triggered the same number of fallbacks. Check stability using all twelve methods, same parameters and scenes, one shuffled pass per round, seed 20270201. Exclude one warm-up and report the median of 11 randomized rounds. No solver changes or new fields.

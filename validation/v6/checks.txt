@@ -1,0 +1,4 @@
+fresh 54000 rows 5400 problems 41010 validated paths Counter({'HaltonFirst': 4101, 'DyadicFirst': 4101, 'LayerFirst': 4101, 'TreeAngle': 4101, 'RowAngle': 4101, 'ClosureAngle': 4101, 'LayerAngle': 4101, 'PaperAngle': 4101, 'TreeLength': 4101, 'LayerLength': 4101})
+replay 4800 rows 480 problems 4620 validated paths Counter({'HaltonFirst': 462, 'DyadicFirst': 462, 'LayerFirst': 462, 'TreeAngle': 462, 'RowAngle': 462, 'ClosureAngle': 462, 'LayerAngle': 462, 'PaperAngle': 462, 'TreeLength': 462, 'LayerLength': 462})
+HaltonFirst identical historic bends 467
+DyadicFirst identical historic bends 453

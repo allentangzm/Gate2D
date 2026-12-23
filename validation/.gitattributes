@@ -1,0 +1,6 @@
+# Keep the checksummed research snapshots byte-for-byte across platforms.
+v4/** -text
+v5/** -text
+v6/** -text
+v6_speed/** -text
+Gate2D_Final/** -text

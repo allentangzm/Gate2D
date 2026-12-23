@@ -8,6 +8,8 @@ Can a two-segment construction from lattice geometry help a planner find clear p
 
 [Day 3 turn calibration](hardware/turns/) compares onboard heading with video estimates across 30 recorded D1 turns. In all ten 90° trials the late marker angle exceeded the onboard reading in magnitude. The report includes individual trials, measurement limitations and reproducible plots.
 
+[Day 4 static camera calibration](hardware/static/) reports five recordings and a placement repeatability study. All 16 main-field checks met the revised 3 cm limit on the final recording. The separate extension check missed it.
+
 ## Try it locally
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.

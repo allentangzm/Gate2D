@@ -1,0 +1,10 @@
+id,status,samples,nonincreasing_pairs,device_final_forward_cm,device_final_left_cm,standing_forward_cm,standing_left_cm
+original,PROTECTIVE_ABORT,2056,0,,,,
+R1,PROTECTIVE_ABORT,959,11,,,,
+R2,PROTECTIVE_ABORT,962,0,,,,
+R3,PROTECTIVE_ABORT,1827,11,,,,
+R4,PROTECTIVE_ABORT,955,11,,,,
+R5,PROTECTIVE_ABORT,990,27,,,,
+17:41,COMPLETED,3404,0,242,12,247.22,13.78
+17:51,MANUAL_STOP,,,,,,
+17:54,COMPLETED,3397,0,242,71,246.48,73.27

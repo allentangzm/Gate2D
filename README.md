@@ -12,6 +12,8 @@ Can a two-segment construction from lattice geometry help a planner find clear p
 
 [Day 5 empty-field routes](hardware/empty/) compares 15 selected D1 recordings. All estimated endpoints fell left of the target. The report includes the P46 repeat, measurement limitations and a reproducible sensitivity analysis.
 
+[Day 6 single-box detours](hardware/layout_b/) reports three D1 runs with the same commands. Endpoint error ranged from 11.06 to 38.21 cm. The analysis includes the change in trial order, camera limitations and contact evidence.
+
 ## Try it locally
 
 Download and extract the repository. Open [the simulator](validation/v2/simulator.html) in a browser. To rerun the original 2D baseline from the repository root with Python 3.11 or later, use a fresh environment.

@@ -1,0 +1,15 @@
+trial,route,samples,contact_recorded,contact,contact_source,video_standing_net_cm,device_standing_net_cm,paired_gap_cm
+P47,Late,3115,0,0,original run.json,263.79,247.05,16.74
+P48,Direct,3035,0,0,original run.json,258.59,241.86,16.73
+P49,Early,3405,0,0,original run.json,274.61,251.93,22.68
+P50,Direct,3039,0,0,original run.json,255.72,239.7,16.02
+P51,Late,3113,0,0,original run.json,264.77,250.93,13.84
+P52,Early,3402,0,0,original run.json,264.42,242.87,21.55
+P53,Late,3116,0,0,original run.json,263.24,248.44,14.8
+P54,Direct,3036,0,0,original run.json,261.73,243.49,18.24
+P55,Early,3390,0,0,original run.json,264.97,246.04,18.93
+P56,Direct,3034,0,0,original run.json,259.33,245.84,13.49
+P57,Late,3126,0,0,original run.json,262.79,245.75,17.04
+P58,Late,3128,0,0,original run.json,263.32,247.9,15.42
+P59,Direct,3038,,0,retrospective operator confirmation,266.06,246.42,19.64
+P60,Early,3410,,0,retrospective operator confirmation,261.4,244.99,16.41

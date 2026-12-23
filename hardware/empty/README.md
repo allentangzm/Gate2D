@@ -14,9 +14,15 @@ Does the location of a bend affect endpoint error? Early and Late use the same n
 
 ## Which recordings count?
 
-These are exploratory estimates from selected physical recordings. **Zero of 15 endpoints have passed formal evidence review.** The five scheduled blocks each cover all three routes (schedule seed 20261228). The original P46 attempt ended in a protective stop. The P46 row represents a subsequent completion with forward camera protection disabled. Six protected attempts stopped, one additional run was manually stopped and another completion lacked video. These attempts remain in the research record. The selected clips cannot establish completion rates or safety. The local P47–P60 run records match the planned route labels. All 14 report completion with the same controller hash and front avoidance off. Twelve list no contact and two leave contact unknown. Their video fields are blank, so the correspondence to these clips relies on sequence and visual review. Independent standing endpoint fields remain blank.
+These are exploratory estimates from selected physical recordings. **Zero of 15 endpoints have passed formal evidence review.** The five scheduled blocks each cover all three routes (schedule seed 20261228). The original P46 attempt ended in a protective stop. The P46 row represents a subsequent completion with forward camera protection disabled. Six protected attempts stopped, one additional run was manually stopped and another completion lacked video. These attempts remain in the research record. The selected clips cannot establish completion rates or safety. The local P47–P60 run records match the planned route labels. All 14 report completion with the same controller hash and front avoidance off. Twelve originally listed no contact. The operator later confirmed no contact for P59 and P60. The [paired ledger](paired.csv) preserves the two original blanks. Their video fields are blank, so the correspondence to these clips relies on sequence and visual review. Independent standing endpoint fields remain blank.
 
 The later frame samples the same standing hold. It adds no independent trials. The blocks 2–5 comparison drops the entire first block, including the P46 repeat, leaving four observations per route. Early still has the highest descriptive RMSE. These measurements alone cannot identify the cause.
+
+## Recovered records
+
+The [P46 ledger](p46.csv) covers nine attempts, with eight telemetry traces. The manual stop has no linked trace. Four aborted traces contain non-increasing timestamps. Both completed traces have increasing timestamps. The selected 17:54 clip is provisionally paired to the second completion. Its video forward displacement was 260.02 cm versus 246.48 cm onboard. The earlier completion stays separate.
+
+For P47–P60 the 14 traces contained 44,387 samples. In all 14 pairs the video forward displacement exceeded the standing onboard estimate by 13.49 to 22.68 cm. The onboard displacement uses median positions from 0.4 s before heading reference to reference and 2–3 s after the final logged stop, projected onto the initial heading. Video uses the field axis. Position reference, calibration and timing differ. No correction was applied. Codex assisted reconciliation.
 
 ## Measurement and limitations
 

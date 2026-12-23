@@ -1,0 +1,4 @@
+trial,status,recorded_contact,contact,contact_source,x_cm,y_cm,error_cm,later_error_cm,video_net_forward_cm
+P61,COMPLETED,0,0,run.json,256.82,74.31,38.21,38.14,279.4
+P63,COMPLETED,0,0,run.json,250.43,43.69,11.06,10.91,273.1
+P65,COMPLETED,,0,Retrospective operator confirmation,253.73,53.49,19.25,19.41,275.75

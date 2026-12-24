@@ -1,12 +1,14 @@
 from pathlib import Path as P
 import re,shutil
+# Match the CJK Unified Ideographs block in both source and output checks.
+HAN_IDEOGRAPH = re.compile(r'[\u4e00-\u9fff]')
 root=P('../..')
 def tr(src,dest,lines):
  s=(root/src).read_text().splitlines()
  it=iter(lines.strip().splitlines())
  result=[]
  for line in s:
-  if re.search('[一-鿿]',line):
+  if re.search(HAN_IDEOGRAPH,line):
    new=next(it,None)
    if new is None:raise ValueError(line)
    links=re.findall(r'\]\((.*?)\)',line)
@@ -310,11 +312,11 @@ P('Reports.html').write_text(head+'<nav>'+''.join(links)+'</nav>'+''.join(sectio
 P('index.html').write_text(head+'<p><a href="Reports.html">Read all reports in one page</a> · <a href="'+pf+'/index.html">Watch the film and review data</a> · <a href="Offline_review.zip">Download the review package</a></p><nav>'+''.join(f'<a href="{p}">{p}</a>' for p in order)+'</nav></main></html>')
 for p in P('.').rglob('*'):
  if not p.is_symlink() and p.suffix in ['.md','.html','.ipynb','.csv','.json']:
-  assert not re.search('[一-鿿]',p.read_text()),p
+  assert not re.search(HAN_IDEOGRAPH,p.read_text()),p
 print(len(docs),'English documents')
 with zipfile.ZipFile('Offline_review.zip','a',zipfile.ZIP_DEFLATED) as z:z.write('Reports.html')
 with zipfile.ZipFile('Offline_review.zip') as z:
  assert z.testzip() is None
  for name in z.namelist():
-  if name.endswith(('.md','.html','.ipynb','.csv','.json','.py')):assert not re.search('[一-鿿]',z.read(name).decode()),name
+  if name.endswith(('.md','.html','.ipynb','.csv','.json','.py')):assert not re.search(HAN_IDEOGRAPH,z.read(name).decode()),name
  print('Verified',len(z.namelist()),'archive entries')

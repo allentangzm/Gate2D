@@ -1,0 +1,4 @@
+Historical B only, fixed E-frame RMSE 25.514586669197683
+If scoring from the standing-marker origin instead, historical RMSE 40.728231813653125
+The second estimate uses extrapolated starts. Neither historical result is a matched control.
+Shorter by cm 9.121828308417435 percent 3.1486541658211076

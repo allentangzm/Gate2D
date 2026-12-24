@@ -1,0 +1,4 @@
+id,start_s,start_x_cm,start_y_cm,stop_s,stop_x_cm,stop_y_cm,radial_cm,contact,evidence,front_avoidance
+P61,7,-22.58,3.85,43,256.82,74.31,38.2111,0,record,off
+P63,6,-22.67,1.88,43,250.43,43.69,11.0635,0,record,off
+P65,6.8,-22.02,2.57,43,253.73,53.49,19.2482,0,retrospective,off

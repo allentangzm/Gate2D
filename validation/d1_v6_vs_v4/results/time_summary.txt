@@ -1,0 +1,3 @@
+TreeAngle solves 40000 median us/solve 16.1201 block range 16.0326 19.9927 bends [('109', '89')]
+LayerAngle solves 40000 median us/solve 0.089 block range 0.0878 0.1611 bends [('109', '89')]
+Ratio of block medians, TreeAngle / LayerAngle 181.21

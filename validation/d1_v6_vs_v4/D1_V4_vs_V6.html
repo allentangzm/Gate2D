@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gate2D · D1 route comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#142e40;font:16px/1.48 system-ui,sans-serif;--teal:#006e64;--orange:#ab4c0c}
+main{max-width:1140px;margin:0 auto;padding:30px 4% 32px}header,nav,.line,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,.label{letter-spacing:.13em;font-size:12px;font-weight:750;text-transform:uppercase}
+header{padding-bottom:14px;border-bottom:1px solid #bdccd3}header span:last-child{color:var(--teal)}
+h1{font:600 clamp(30px,4vw,50px)/1.12 Georgia,serif;margin:25px 0 9px;letter-spacing:-.03em}
+h2{font-size:20px;margin:0 0 10px}p{margin:6px 0 12px}p,li{max-width:75ch}.sub{color:#455f6d;font-size:17px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:15px}.card{background:white;border:1px solid #d4dfe2;border-radius:14px;padding:20px;min-width:0}
+button{font:inherit;font-weight:600;font-size:14px;border:1px solid #bcccd0;border-radius:8px;background:white;color:inherit;padding:6px 11px;cursor:pointer}
+button[aria-pressed=true]{background:#142e40;color:white;border-color:#142e40}
+button:hover{box-shadow:0 0 0 2px #cadcde}nav{justify-content:flex-start;gap:5px}
+.a{color:var(--orange)}.b{color:var(--teal)}.label{color:#57707b}
+svg{width:100%;display:block;margin:5px 0}svg text{font:600 14px system-ui,sans-serif;fill:#234255}svg .axis{font:13px system-ui,sans-serif;fill:#526b76}
+svg .a{fill:var(--orange)}svg .b{fill:var(--teal)}.route{fill:none;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round}
+small,.note,footer{font-size:13px;color:#50636f}.bar{margin:0 0 7px;font-size:14px}.bar input{flex:1;min-width:80px;accent-color:var(--teal)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;margin:6px 0 16px}td,th{padding:9px 2px;border-bottom:1px solid #d9e4e7;text-align:right}
+td:first-child,th:first-child{text-align:left}td:nth-child(2),th:nth-child(2){color:var(--orange)}td:nth-child(3),th:nth-child(3){color:var(--teal)}
+.call{color:#124640;background:#e2f4ef;padding:13px 15px;border-radius:9px;font-size:14px}.lower{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}
+.lower p,.lower li{font-size:15px}ol{padding-left:19px;margin:10px 0}li+li{margin-top:8px}footer{margin-top:18px}a{color:#006b64}
+@media(max-width:840px){.grid,.lower{grid-template-columns:1fr}.card{padding:14px}main{padding:17px 3%}svg text{font-size:16px}header{font-size:10px}}
+@media print{main{padding:0}.card{break-inside:avoid}nav,.bar{display:none}body{background:white}}
+</style></head>
+<body><main>
+<header><span>Gate2D &nbsp; / &nbsp; D1 &nbsp; / &nbsp; Layout B</span><span>Offline design &nbsp;·&nbsp; 0 new trials</span></header>
+<h1>Does one fewer bend help the D1?</h1>
+<p class="sub">Two plans reach the same target. The proposed field test measures where the robot actually stops and whether its back marker stays outside a virtual circle.</p>
+<section class="grid">
+<div class="card">
+<div class="line"><strong>Planned paths</strong><nav aria-label="Choose routes"><button id="both" aria-pressed="true">Both</button><button id="old" aria-pressed="false" class="a">A · V4</button><button id="new" aria-pressed="false" class="b">B · V6</button></nav></div>
+<svg viewBox="0 0 600 420" role="img" aria-labelledby="cap desc">
+<title id="cap">Top view in centimeters</title><desc id="desc">Forward is right. V4 uses two interior turns. V6 passes through one bend at 109 forward, 89 left. Both plans stay at least 60 cm from the virtual center.</desc>
+<defs><pattern id="grid" x="60" y="60" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" stroke="#d1dfe3" fill="none" stroke-width="1.4"/></pattern></defs>
+<rect x="60" y="60" width="480" height="320" fill="#f7fafb"/><rect x="60" y="60" width="480" height="320" fill="url(#grid)" stroke="#cfdde1"/>
+<g text-anchor="middle"><text class="axis" x="60" y="398">0</text><text class="axis" x="140" y="398">40</text><text class="axis" x="220" y="398">80</text><text class="axis" x="300" y="398">120</text><text class="axis" x="380" y="398">160</text><text class="axis" x="460" y="398">200</text><text class="axis" x="540" y="398">240</text>
+<text x="300" y="417" class="axis">Forward (cm) →</text></g><g text-anchor="end">
+<text class="axis" x="50" y="65">120</text><text class="axis" x="50" y="145">80</text><text class="axis" x="50" y="225">40</text><text class="axis" x="50" y="305">0</text><text class="axis" x="50" y="385">−40</text></g>
+<text transform="translate(15 220) rotate(-90)" text-anchor="middle" class="axis">Left (cm) →</text>
+<circle cx="300" cy="260" r="120" stroke="#886a8c" stroke-width="2" stroke-dasharray="5 5" fill="#eee6ef" fill-opacity=".72"/>
+<path d="M60 300L540 220" stroke="#8398a6" stroke-dasharray="5 6" stroke-width="1.6"/>
+<rect x="265" y="237" width="70" height="46" rx="2" fill="#cfbcd2" stroke="#876a8e"/>
+<circle cx="300" cy="260" r="4" fill="#664666"/>
+<g text-anchor="middle"><text x="300" y="306">Virtual box</text><text x="300" y="327" class="axis">60 cm radius</text></g>
+<g id="groupA"><path id="pathA" class="route" d="M60 300L220 140L460 140L540 220" stroke="#b9540a" stroke-dasharray="10 6"/>
+<g fill="#b9540a"><rect x="214" y="134" width="12" height="12"/><rect x="454" y="134" width="12" height="12"/></g>
+<text class="a" x="130" y="125">(80, 80)</text><text class="a" x="422" y="124">(200, 80)</text>
+<circle id="dotA" cx="0" cy="0" r="8" fill="#b9540a" stroke="white" stroke-width="2" visibility="hidden"/></g>
+<g id="groupB"><path id="pathB" class="route" d="M60 300L278 122L540 220" stroke="#00766b"/>
+<circle cx="278" cy="122" r="7" fill="#00766b"/><text class="b" x="278" y="101" text-anchor="middle">(109, 89)</text>
+<circle id="dotB" cx="0" cy="0" r="8" fill="#00766b" stroke="white" stroke-width="2" visibility="hidden"/></g>
+<g fill="#142e40" stroke="#fff" stroke-width="2"><circle cx="60" cy="300" r="7"/><circle cx="540" cy="220" r="7"/></g>
+<text x="72" y="328">S (0, 0)</text><text x="537" y="244" text-anchor="end">T (240, 40)</text>
+<text x="60" y="34" class="a">■ &nbsp;V4 fixed route</text><text x="300" y="34" class="b">● &nbsp;V6 minimum turn</text>
+</svg>
+<div class="bar"><label for="pct">Route progress</label><input type="range" min="0" max="100" step="1" value="0" id="pct"><output id="value" for="pct">0%</output></div>
+<small>Move the slider to inspect equal fractions of each planned distance. Dots show geometry only. No timing, body footprint or field tracking is simulated.</small>
+</div>
+<div class="card"><div class="label">01 &nbsp; / &nbsp; Geometry</div><h2>What changes at the bend?</h2>
+<table><thead><tr><th>Metric</th><th>A · V4</th><th>B · V6</th></tr></thead><tbody>
+<tr><td>Interior bends</td><td>2</td><td>1</td></tr>
+<tr><td>Length (cm)</td><td>289.71</td><td>280.58</td></tr>
+<tr><td>Largest bend</td><td>45.00°</td><td>59.74°</td></tr>
+<tr><td>Total yaw incl. start</td><td>135.00°</td><td>98.97°</td></tr>
+<tr><td>Closest to center (cm)</td><td>60.00</td><td>60.40</td></tr>
+<tr><td>Last leg (cm)</td><td>56.57</td><td>139.86</td></tr>
+<tr><td>Effect of final 3° (cm)</td><td>2.96</td><td>7.32</td></tr>
+</tbody></table>
+<div class="call"><strong>9.12 cm shorter, with a longer last leg.</strong> A 3° heading error confined to that leg moves the V6 endpoint about 2.5 times as far. Test whether less turning offsets this sensitivity.</div>
+<p class="note">The unchanged V6 LayerAngle solver chose a tied minimum on the V4 side. An independent scan checked 57,599 grid points and found 5,638 feasible bends at the matched 60 cm radius. The straight line crosses the center.</p>
+</div></section>
+<section class="lower">
+<div class="card"><div class="label">02 &nbsp; / &nbsp; Before motion</div><h2>Three different kinds of evidence</h2>
+<p><b>Past D1 footage.</b> The original V4 stops missed the fixed target by 38.21, 11.06 and 19.25 cm. Changing the reference to the standing starts changes RMSE from 25.51 to 40.73 cm. Those starts were outside the calibrated area.</p>
+<p><b>Model sensitivity.</b> The late-turn, zero-yaw calculation gives endpoint RMSE of 30.28 cm for A and 25.18 cm for B. The modeled marker entered the circle in 0 of 15,625 and 125 of 625 combinations. Earlier turn readings give zero for both. These combinations reuse calibration data and cannot estimate a collision rate.</p>
+<p><b>Desktop search.</b> V6 and a Halton-seeded tree returned the same bend. Block medians were 0.089 and 16.120 µs per solve on one repeated scene. A fixed V4 route requires no search. Film the walking test separately.</p>
+</div>
+<div class="card"><div class="label">03 &nbsp; / &nbsp; Proposed field protocol</div><h2>Film a pair, then test repeatability</h2>
+<ol><li>Use the calibrated back marker at standing height. Verify the stop control and keep protections active. Follow the <a href="https://www.ff.com/us/aegis/hello/">manufacturer’s guidance</a> including 2 m of clear space around the moving robot. Use an overlay only.</li>
+<li>For a demonstration, film one complete attempt per route. Require separate on-site approval before each start. Save every attempt.</li>
+<li>For evidence, collect ten fresh pairs, five per order. Match the controller, speed, marker and camera. Use the standing origin and fixed field axes.</li>
+<li>Compare endpoint errors within pairs. Report crossings, incomplete runs, physical contacts, missing measurements and elapsed time separately.</li></ol>
+<p class="note">A marker passing the model test cannot certify clearance for the legs. Keep Layout C as a no-solution example for this one-bend search.</p>
+</div>
+</section>
+<footer>Gate2D · Experimental design · See README.md in the study kit for sources, criteria and reproduction. Ziming Tang supplied the mathematics. The team supplied the D1 records. Codex assisted with analysis, software and presentation. No hardware interface is included.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+function choose(mode){
+ for(const id of ['both','old','new'])el(id).setAttribute('aria-pressed',String(mode===id));
+ el('groupA').setAttribute('visibility',mode==='new'?'hidden':'visible');
+ el('groupB').setAttribute('visibility',mode==='old'?'hidden':'visible');
+ update();
+}
+function update(){
+ const p=Number(el('pct').value);
+ el('value').textContent=p+'%';
+ for(const id of ['A','B']){
+  const path=el('path'+id),dot=el('dot'+id);
+  const point=path.getPointAtLength(path.getTotalLength()*p/100);
+  dot.setAttribute('cx',point.x);dot.setAttribute('cy',point.y);
+  dot.setAttribute('visibility',p>0&&p<100&&el('group'+id).getAttribute('visibility')==='visible'?'visible':'hidden');
+ }
+}
+for(const id of ['both','old','new'])el(id).onclick=()=>choose(id);
+el('pct').oninput=update;
+choose('both');
+</script></body></html>

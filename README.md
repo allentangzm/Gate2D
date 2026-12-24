@@ -4,6 +4,8 @@ When the straight line is blocked, can a planner pick a clear bend with the smal
 
 **[Read the research report (PDF)](validation/Gate2D_Final/Gate2D_Research.pdf)** · [Run the offline demo](validation/Gate2D_Final/) · [Verify the benchmark](validation/v6_speed/) · [Watch a D1 trial](hardware/layout_c/P66.mp4)
 
+[Compare the V4 and V6 paths](validation/d1_v6_vs_v4/) in Layout B. Download the folder and open [the interactive figure](validation/d1_v6_vs_v4/D1_V4_vs_V6.html) locally. The D1 comparison is a proposed experiment. Only the desktop checks and historical calibration analysis have run.
+
 ## Main findings
 
 | Experiment | Result | Scope |

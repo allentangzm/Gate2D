@@ -1,0 +1,3 @@
+route,n,completed,contacts,mean_elapsed_s,mean_settled_s,mean_command_intervals_s,scheduled_mid_pauses_s,scheduled_cm,rmse_cm,mean_error_cm,median_error_cm,previous_rmse_cm,late_rmse_cm,start_relative_rmse_cm,bias_forward_cm,bias_left_cm
+V4,3,3,0,31.39333,31.93667,12.77,15.0,289.71,25.33986,22.93633,19.5692,25.51459,25.38652,41.19177,13.486,17.355
+V6,3,3,0,21.77,22.27333,10.58333,9.0,280.58,18.96397,18.73943,18.0254,18.96397,18.95064,34.35463,8.256,8.996

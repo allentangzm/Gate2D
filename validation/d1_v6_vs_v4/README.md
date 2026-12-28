@@ -1,6 +1,8 @@
 # Gate2D | D1 comparison of the V4 and V6 routes
 
-**Status** — The desktop tests have run. The D1 experiment is proposed. There are zero new hardware attempts. Open [the interactive figure](D1_V4_vs_V6.html) in a browser. No driver, robot connection, video upload or device command is included.
+**Study status.** The desktop checks are complete. The proposed ten randomized pairs remain unrecorded. A [separate hardware pilot](../../hardware/layout_b_v6/) compares three selected V6 runs with the three historical V4 runs. It used a physical box on different days and leaves the paired sheets here blank.
+
+Open [the interactive figure](D1_V4_vs_V6.html) locally to compare the planned paths.
 
 ## Question and scope
 

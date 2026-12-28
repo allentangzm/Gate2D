@@ -1,0 +1,34 @@
+{
+  "registration_date": "2026-12-23",
+  "trial_ids": [
+    "P67",
+    "P68",
+    "P69"
+  ],
+  "reference_ids": [
+    "P61",
+    "P63",
+    "P65"
+  ],
+  "study": "V6 fixed-route pilot",
+  "layout": "B",
+  "goal_E_cm": [
+    240,
+    40
+  ],
+  "design_bend_cm": [
+    109.0,
+    89.0
+  ],
+  "planned_leg_lengths_cm": [
+    140.72,
+    139.86
+  ],
+  "planned_total_length_cm": 280.58,
+  "planned_intermediate_holds_s": [
+    3.0,
+    3.0,
+    3.0
+  ],
+  "planned_final_hold_s": 15.0
+}

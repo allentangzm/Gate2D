@@ -1,0 +1,7 @@
+trial,route,turn_video_s,settled_video_s,elapsed_s,through_settling_s,command_intervals_s,scheduled_mid_pauses_s,terminal_hold_s,scheduled_cm,forward_cm,left_cm,error_cm,late_check_cm,start_relative_cm,previous_cm,status,contact,contact_source,telemetry_rows
+P61,V4,7.8,39.8,31.62,32.23,13.0,15.0,30.0,289.71,255.4064,74.1742,37.4864,37.4861,49.0585,38.2111,COMPLETED,0,run.json,3929
+P63,V4,6.8,38.6,31.31,31.79,12.68,15.0,30.0,289.71,250.9172,44.354,11.7534,11.9029,34.6274,11.0635,COMPLETED,0,run.json,3915
+P65,V4,7.3,39.0,31.25,31.79,12.63,15.0,30.0,289.71,254.1332,53.5355,19.5692,19.6606,38.5291,19.2482,COMPLETED,0,Retrospective operator confirmation,3912
+P67,V6,7.3,29.6,22.0,22.5,10.81,9.0,15.0,280.58,244.4003,62.1735,22.6059,22.5893,33.1013,22.6059,COMPLETED,0,run.json and results.csv,2702
+P68,V6,7.0,28.7,21.59,22.04,10.42,9.0,15.0,280.58,251.2837,29.2467,15.587,15.6222,36.5032,15.587,COMPLETED,0,Operator confirmed. Updated run.json and results.csv agree.,2677
+P69,V6,7.2,29.3,21.72,22.28,10.52,9.0,15.0,280.58,249.0839,55.5691,18.0254,17.9736,33.3548,18.0254,COMPLETED,0,run.json and results.csv,2686

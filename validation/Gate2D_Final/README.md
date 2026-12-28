@@ -2,6 +2,8 @@
 
 [Read the ten-page report](Gate2D_Research.pdf). It combines the original one-bend study, a second experiment on new fields, a clearance sensitivity analysis and a proposed D1 pilot. The two included briefs retain their own page numbers. Use the PDF bookmarks to move between studies.
 
+**Field update.** The report predates the [six-run Layout B comparison](../../hardware/layout_b_v6/). The D1 later followed a fixed V6 route in a separate unpaired pilot. The proposed randomized study remains open.
+
 ## Try one field
 
 After downloading the repository, open [demo/Explorer.html](demo/Explorer.html) in a local browser. Choose field 25 and lower the maximum turn from 45° to 40°. The reported minimum is 41.59°. The viewer filters stored answers.

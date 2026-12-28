@@ -1,0 +1,8 @@
+trial,order,raw_attempt,include,reason
+P61,1,1,1,One recorded attempt.
+P63,1,1,1,One recorded attempt.
+P65,1,1,1,One recorded attempt.
+P67,1,1,0,Superseded by operator request. Preserved in the earlier archive.
+P67,2,1,1,Replacement selected by operator. Count once for the P67 pilot slot.
+P68,1,1,1,One recorded attempt with matching device log and video.
+P69,1,1,1,"Matched log, completed desktop record and video."
